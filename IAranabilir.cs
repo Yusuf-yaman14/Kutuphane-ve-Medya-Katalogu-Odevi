@@ -1,4 +1,4 @@
-namespace KutuphaneKatalogu.Arayuzler
+namespace KutuphaneKatalogu
 {
     public interface IAranabilir
     {

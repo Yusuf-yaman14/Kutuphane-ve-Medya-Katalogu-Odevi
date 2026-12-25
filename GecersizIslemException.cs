@@ -1,6 +1,6 @@
 using System;
 
-namespace KutuphaneKatalogu.Hatalar
+namespace KutuphaneKatalogu
 {
     public class GecersizIslemException : Exception
     {
