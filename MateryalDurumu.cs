@@ -1,4 +1,4 @@
-namespace KutuphaneKatalogu.Modeller
+namespace KutuphaneKatalogu
 {
     public enum MateryalDurumu
     {
