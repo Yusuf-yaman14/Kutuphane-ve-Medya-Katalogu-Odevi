@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Text;
 
 namespace KutuphaneKatalogu
@@ -8,12 +9,20 @@ namespace KutuphaneKatalogu
         static void Main(string[] args)
         {
             Console.OutputEncoding = Encoding.UTF8;
-            Console.WriteLine("=== Kütüphane ve Medya Kataloğu ===");
+            Console.WriteLine("=== Kütüphane ve Medya Kataloğu ===\n");
 
-            Uye ornekUye = new Uye("Ahmet Yılmaz", "0555 111 22 33");
-            Console.WriteLine(ornekUye);
-            Console.WriteLine($"'ahmet' araması eşleşti mi: {ornekUye.Eslesir("ahmet")}");
-            Console.WriteLine($"Varsayılan materyal durumu: {MateryalDurumu.Rafta}");
+            List<Materyal> materyaller = new List<Materyal>
+            {
+                new Kitap("Kürk Mantolu Madonna", 1943, "Sabahattin Ali", 160),
+                new Kitap("Suç ve Ceza", 1866, "Fyodor Dostoyevski", 687),
+                new Dergi("Bilim ve Teknik", 2026, 701),
+                new Dvd("Interstellar", 2014, 169)
+            };
+
+            foreach (Materyal materyal in materyaller)
+            {
+                Console.WriteLine(materyal);
+            }
         }
     }
 }
