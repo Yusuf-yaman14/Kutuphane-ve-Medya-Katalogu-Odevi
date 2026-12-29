@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio & VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
